@@ -1,0 +1,10 @@
+.env
+/*
+!.gitignore
+!/themes/
+/themes/*
+!/themes/AI Test Theme/
+!/plugins/
+/plugins/*
+!/plugins/dolce-casa-storefront-rebuild/
+!/plugins/dolce-casa-commerce/
